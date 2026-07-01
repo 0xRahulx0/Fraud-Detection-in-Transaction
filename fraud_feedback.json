@@ -1,0 +1,34 @@
+[
+  {
+    "transaction_type": "Transfer",
+    "data": {
+      "transaction_type": "Transfer",
+      "amount": 500.0,
+      "receiver_balance_old": 1000.0,
+      "receiver_balance_new": 1500.0,
+      "sender_balance_old": 2000.0,
+      "sender_balance_new": 100.0
+    },
+    "correct_label": "Fraud"
+  },
+  {
+    "transaction_type": "Cash Out",
+    "data": {
+      "transaction_type": "Cash Out",
+      "withdrawal_amount": 200.0,
+      "balance_before": 1000.0,
+      "balance_after": 700.0
+    },
+    "correct_label": "Fraud"
+  },
+  {
+    "transaction_type": "Cash Out",
+    "data": {
+      "transaction_type": "Cash Out",
+      "withdrawal_amount": 200.0,
+      "balance_before": 1000.0,
+      "balance_after": 500.0
+    },
+    "correct_label": "Fraud"
+  }
+]
